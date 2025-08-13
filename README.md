@@ -1,1 +1,2 @@
-# link2
+# Image editing is the process of modifying or enhancing photos using software tools. It can involve adjusting colors, brightness, and contrast, removing unwanted objects, 
+adding effects, or even combining multiple images to create something new. Whether for professional design, social media, or personal projects, image editing helps make visuals more appealing and impactful. https://www.cridos.tech/2025/08/best-free-photo-editor-free-online.html
